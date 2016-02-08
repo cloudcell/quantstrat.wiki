@@ -1,6 +1,6 @@
-The following has to be re-worked into a sensible argument that supports the following statement:  
-incorrect function arguments or exceptions within a function must not change the format of the output from that function.  
-Only output value(s) must reflect the exception, perhaps with NAs.  
+The following has to be re-worked into a sensible argument that supports the following statement:
+  
+_Incorrect function arguments or exceptions within a function must not change the format of the output from that function. Only output value(s) must reflect the exception, perhaps with NAs._  
 
 ***
 
