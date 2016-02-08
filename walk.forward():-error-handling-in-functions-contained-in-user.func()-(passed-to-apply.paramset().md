@@ -1,9 +1,9 @@
-The following has to be re-worked into a sensible argument that supports the following statements:
-1. functions must not change the format of the output.
+The following has to be re-worked into a sensible argument that supports the following statements:  
+1. functions must not change the format of the output.  
 2. functions that encounter an exception, must not change the format of the output, but only values 
-   (perhaps to NAs).
+   (perhaps to NAs).  
 
-[Source](https://github.com/cloudcello/quantstrat/commit/30226fbd24fb7a5aec3517322e8cc2695252adcc#diff-94884ff4751ba869d47016eb6d8867a7R88)
+[Source](https://github.com/cloudcello/quantstrat/commit/30226fbd24fb7a5aec3517322e8cc2695252adcc#diff-94884ff4751ba869d47016eb6d8867a7R88)  
 **___The following comment belongs in a manual (selectively)___**  
 FIXME: This is a temporary hack. Functions must handle exceptions
 themselves and produce NAs in exceptional cases. Because
