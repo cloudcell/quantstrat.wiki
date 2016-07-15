@@ -8,10 +8,7 @@ A (Joshua Ulrich): the label can be anything. It doesn't have to make sense with
 
 Q: how do I set up a stop loss rule ?
 
-(the explanations below are closely based on answers by Brian Peterson; 
-note:  we cannot stay within the confines of the regular "include" file for demos)
-
-A: the basic process works something like this...
+A: (Brian Peterson) the basic process works something like this...
 (I'm going to pattern this discussion off luxor.5.ordersets for easy reference)
 (I thought we could stay within the confines of the include file but we can't this time)
 
