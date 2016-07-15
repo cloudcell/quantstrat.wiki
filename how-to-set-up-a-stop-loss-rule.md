@@ -1,3 +1,7 @@
+
+
+***
+
 Q: how do I set up a stop loss rule ?
 
 (the explanation is closely based on an answer by Brian Peterson; 
@@ -16,6 +20,16 @@ first, you need to define an orderset name for all the orders you want to link t
 
 - so, in the luxor 5 demo, the entry is 'EnterLONG', and the orderset is 'ocolong'
 - so the chained stop and takeprofit order share the orderset, and include:  type='chain', parent='EnterLONG',
+
+
+***
+
+Q: is the orderset critical? only if you want oco behaviour for multiple resting orders, no?
+
+A: if you don't want oco, you don't need ordersets.  if you don't want orders enetered after an entry for things like takeprofit or stops, you don't need chains
+
+
+***
 
 Q: thank you very much braverock, I see that the initial (luxor1) example just has dummy stoploss parameters. 
 I my understanding correct here ?  
