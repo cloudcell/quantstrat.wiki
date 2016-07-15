@@ -1,10 +1,14 @@
 
+Q: what if an order wouldn't cancel the other, what would the prefix be ?
+(or any prefix as you like, it just have to make sense with the rule it goes along with?)
+
+A (Joshua Ulrich): the label can be anything. It doesn't have to make sense with the rule it belongs to, but doing that helps if you look at the order book.
 
 ***
 
 Q: how do I set up a stop loss rule ?
 
-(the explanation is closely based on an answer by Brian Peterson; 
+(the explanations below are closely based on answers by Brian Peterson; 
 note:  we cannot stay within the confines of the regular "include" file for demos)
 
 A: the basic process works something like this...
