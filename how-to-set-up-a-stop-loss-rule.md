@@ -1,0 +1,22 @@
+Q: how do I set up a stop loss rule ?
+
+(the explanation is closely based on an answer by Brian Peterson; 
+note:  we cannot stay within the confines of the regular "include" file for demos)
+
+A: the basic process works something like this...
+(I'm going to pattern this discussion off luxor.5.ordersets for easy reference)
+
+First, you need to define an orderset name for all the orders you want to link together
+
+(I thought we could stay within the confines of the include file but we can't this time)
+
+the basic process works something like this... 
+(I'm going to pattern this discussion off luxor.5.ordersets for easy reference)
+first, you need to define an orderset name for all the orders you want to link together all your related orders: entry, normal exit, stop exit, need to share the same orderset. You'll also want to *chain* your stop-loss or arbitrary (non-signal) take profit orders to the entry order.
+
+- so, in the luxor 5 demo, the entry is 'EnterLONG', and the orderset is 'ocolong'
+- so the chained stop and takeprofit order share the orderset, and include:  type='chain', parent='EnterLONG',
+
+Q: thank you very much braverock, I see that the initial (luxor1) example just has dummy stoploss parameters. 
+I my understanding correct here ?  
+A: yes 
