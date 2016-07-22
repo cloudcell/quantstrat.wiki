@@ -30,6 +30,12 @@ A: if you don't want oco, you don't need ordersets.  if you don't want orders en
 
 ***
 
-Q: thank you very much braverock, I see that the initial (luxor1) example just has dummy stoploss parameters. 
-I my understanding correct here ?  
+Q: Is the initial (luxor1) example just has dummy stoploss parameters? 
 A: yes 
+
+***
+
+Also, this might help https://github.com/cloudcell/quantstrat/wiki/order-attributes-and-types
+
+***
+
